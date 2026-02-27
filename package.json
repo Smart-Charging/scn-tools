@@ -20,7 +20,7 @@
   "homepage": "https://bitbucket.org/smartcharging/scn-tools#readme",
   "dependencies": {
     "@smartcharging/scn-bridge": "git+https://bitbucket.org/smartcharging/scn-bridge.git",
-    "better-sqlite3": "^5.4.3",
+    "better-sqlite3": "^12.6.2",
     "uuid": "^3.3.3",
     "yargs": "^14.2.0"
   },
